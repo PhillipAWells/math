@@ -5,14 +5,14 @@ Matrix math for TypeScript: arithmetic, decompositions, linear algebra, norms an
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Sponsor](https://img.shields.io/github/sponsors/PhillipAWells)](https://github.com/sponsors/PhillipAWells)
 
-Version 4.0.0 is not released yet. It contains the matrix module only.
+There is no stable release of 4.0.0 yet, only dev builds. It contains the matrix module only.
 
 ## Installation
 
-Once released:
+Install the dev build. Without `@dev` you get an empty placeholder until the first release.
 
 ```bash
-yarn add @pawells/math
+yarn add @pawells/math@dev
 ```
 
 The package is ESM-only and supports Node.js 22 and later.
