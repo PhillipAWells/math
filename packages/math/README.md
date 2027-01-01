@@ -52,6 +52,8 @@ Invalid matrices and impossible operations throw `MatrixError`; invalid vectors 
 | Norms and properties | `MatrixFrobeniusNorm`, `MatrixSpectralNorm`, `MatrixNuclearNorm`, `Matrix1Norm`, `MatrixInfinityNorm`, `MatrixMaxNorm`, `MatrixPNorm`, `MatrixNormalize`, `MatrixIsOrthogonal`, `MatrixIsPositiveDefinite` |
 | Transformations | `MatrixRotation2D`, `MatrixRotation3D`, `MatrixRotation3DRoll`, `MatrixRotation3DPitch`, `MatrixRotation3DYaw`, `MatrixRotation3DEulerAngles`, `MatrixScale2D`, `MatrixScale3D`, `MatrixShear2D`, `MatrixShear3D`, `MatrixReflection2D`, `MatrixTranslation2D`, `MatrixTranslation3D`, `MatrixTransform2D`, `MatrixTransform3D`, `MatrixDirection3D`, `MatrixView`, `MatrixLookAt`, `MatrixTRS`, `MatrixDecomposeTRS`, `MatrixPerspective`, `MatrixOrthographic` |
 
+Angles are in radians, except for `MatrixRotation3DEulerAngles`, which takes degrees.
+
 ## Numerical limits
 
 - `MatrixLU`, and so `MatrixSolve` and `MatrixInverse` above 3×3, treat a pivot below `1e-12` as singular. The limit is absolute, so scale very small matrices first.
