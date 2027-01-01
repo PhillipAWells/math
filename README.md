@@ -9,14 +9,14 @@ Extended math utilities.
 
 | Package | Description |
 | --- | --- |
-| [`@pawells/math`](packages/math/README.md) | Matrix math: arithmetic, decompositions, linear algebra, norms and transformations. Version 4.0.0, not released yet. |
+| [`@pawells/math`](packages/math/README.md) | Matrix math: arithmetic, decompositions, linear algebra, norms and transformations. Dev builds of 4.0.0 only, so far. |
 
 ## Installation
 
-Once released:
+Install the dev build. Without `@dev` you get an empty placeholder until the first release.
 
 ```bash
-yarn add @pawells/math
+yarn add @pawells/math@dev
 ```
 
 To work on the repository:
